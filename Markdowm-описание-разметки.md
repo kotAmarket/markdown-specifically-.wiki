@@ -57,7 +57,7 @@
 
 * #### Lable
 ```
-!!! lable "Lable text"{color=#000 background=#fff size=12}size=12}
+!!! lable "Lable text"{color=#000 background=#fff size=12}
 ```
 результат:
 [show link](https://drive.google.com/file/d/1Gvv2-n2j-vYbyVJWy3JcF7oMKRkCc2DX/view?usp=sharing)
