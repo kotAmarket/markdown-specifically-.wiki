@@ -51,6 +51,7 @@
 где:
 * color - цвет текста.
 * background - цвет фона.
+* size - размер шрифта 
 
 результат:
 [show link](https://drive.google.com/file/d/14ACv8JlOlMUF3XQ9gexIqynlcHptnfAo/view?usp=sharing)
